@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Vue.js (state, reactivity, component patterns)",
+        "children": [
+            "How do Vue 3 reactivity works (refs/reactive/computed/watch), and what are common pitfalls when mutating nested state?",
+            "Design a reusable Vue component API (props/emits/slots) for complex data flows—how would you handle controlled vs uncontrolled patterns?",
+            "In a large Vue app, how do you structure state management (Pinia/Vuex), prevent tight coupling, and choose between local state vs centralized stores?"
+        ]
+    },
+    {
+        "name": "Vue.js (performance, tooling, SSR, testing)",
+        "children": [
+            "What are practical techniques to improve Vue performance (render optimization, virtualization, memoization strategies, avoiding unnecessary re-renders)?",
+            "How would you test Vue components (unit/integration/e2e) to validate user flows and regression risks—what to mock and what to avoid mocking?",
+            "For SSR/hydration in Vue (Nuxt or custom), what issues can arise (mismatches, async data, caching), and how do you diagnose and fix them?"
+        ]
+    },
+    {
+        "name": "JavaScript/TypeScript mastery for UI engineering",
+        "children": [
+            "Explain the event loop and how microtasks/macrotasks affect UI responsiveness (e.g., Promise chains, timers).",
+            "How do you use TypeScript to model UI state safely (discriminated unions, generics, exhaustive checks) without making types overly complex?",
+            "In a real codebase, how do you balance type strictness vs developer velocity, and what patterns do you use to prevent type drift (e.g., typed API clients, schema validation)?"
+        ]
+    },
+    {
+        "name": "Frontend Architecture & Component Design",
+        "children": [
+            "How do you decide component boundaries (container vs presentational, composition vs inheritance) and avoid prop drilling?",
+            "What strategies help keep components maintainable as features grow (naming conventions, folder structure, separation of concerns)?",
+            "Describe an approach to design scalable UI architecture (feature-based modules, shared design system, state ownership rules) and how you enforce it across a team."
+        ]
+    },
+    {
+        "name": "Network, Rendering, and UX Performance",
+        "children": [
+            "How do you measure and debug frontend performance (LCP/CLS/INP, profiling in DevTools, using traces) and prioritize fixes?",
+            "When implementing infinite scroll or pagination, how do you avoid layout shifts and jank while keeping data fetching efficient?",
+            "What are advanced strategies for performance under real-world constraints (HTTP caching, prioritization, code-splitting heuristics, resource hints) and how do you validate improvements with benchmarks?"
+        ]
+    },
+    {
+        "name": "Web Platform APIs & Security",
+        "children": [
+            "Explain CORS, CSRF, and XSS at an implementation level—how do they affect a typical SPA and what mitigations do you apply?",
+            "How do you handle authentication tokens securely in a SPA (storage choices, refresh flows, avoiding token leakage) and why?",
+            "For a high-security SPA, how do you implement defense-in-depth (CSP, SRI, secure cookie strategies, sanitization libraries) and verify it with audits/tests?"
+        ]
+    }
+]

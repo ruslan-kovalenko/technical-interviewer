@@ -1,0 +1,65 @@
+[
+    {
+        "name": "React Basics & State Management",
+        "children": [
+            "How do you manage component state and trigger re-renders with useState/useReducer?",
+            "Explain how to use useEffect and common dependency pitfalls (e.g., stale closures, missing deps)."
+        ]
+    },
+    {
+        "name": "React Application Architecture",
+        "children": [
+            "How do you structure routes and data fetching in a React app (e.g., React Router + fetching patterns)?",
+            "What’s the difference between controlled vs uncontrolled components, and when would you choose each?"
+        ]
+    },
+    {
+        "name": "HTML/CSS Fundamentals",
+        "children": [
+            "Explain box model and how margin vs padding affect layout.",
+            "How do flexbox and grid differ, and when would you use each?"
+        ]
+    },
+    {
+        "name": "JavaScript Fundamentals (ES6+)",
+        "children": [
+            "What are closures and how do they affect variable scope in JavaScript?",
+            "Explain promises vs async/await and how error handling works with each."
+        ]
+    },
+    {
+        "name": "TypeScript Basics",
+        "children": [
+            "What are interfaces vs type aliases, and when would you use each?",
+            "Explain generics with a simple example scenario (e.g., reusable function/component types)."
+        ]
+    },
+    {
+        "name": "Backend APIs & HTTP",
+        "children": [
+            "Explain the HTTP request/response lifecycle and common status codes (200, 201, 400, 401, 404, 500).",
+            "How do you design REST endpoints and what makes an endpoint idempotent?"
+        ]
+    },
+    {
+        "name": "Node.js & Express",
+        "children": [
+            "How do middleware and routing work in Express, and what’s the order of execution?",
+            "How do you handle errors centrally in an Express app (e.g., error-handling middleware)?"
+        ]
+    },
+    {
+        "name": "Databases & Data Modeling",
+        "children": [
+            "What is normalization, and why do we use it in relational databases?",
+            "Explain the difference between primary keys and foreign keys, including cascading behaviors."
+        ]
+    },
+    {
+        "name": "Git, Testing & Deployment Basics",
+        "children": [
+            "What’s the difference between pull, rebase, and merge in Git, and when might you use each?",
+            "How would you set up basic automated testing (unit vs integration) and run it in CI?"
+        ]
+    }
+]

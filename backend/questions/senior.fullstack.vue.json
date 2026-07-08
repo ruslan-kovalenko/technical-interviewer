@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Frontend Architecture & Performance (with Vue)",
+        "children": [
+            "How would you structure a Vue 3 application (composition patterns, state management, routing boundaries) to keep it scalable and testable?",
+            "Design an end-to-end performance strategy for a Vue SPA: what metrics would you track, which bottlenecks do you investigate, and what optimizations would you apply?",
+            "Discuss how you would prevent and diagnose memory leaks in a Vue app (component lifecycle, event listeners, caches) under heavy client-side navigation."
+        ]
+    },
+    {
+        "name": "API Design, HTTP, and Security (AuthZ/AuthN)",
+        "children": [
+            "Describe a secure token-based authentication approach (e.g., JWT/session) and how you would implement refresh/token rotation and secure storage in a SPA.",
+            "How would you design REST endpoints (idempotency, pagination, filtering, versioning) and document them for long-term maintainability?",
+            "For a real-world app, explain how you would implement authorization (RBAC/ABAC) consistently across frontend and backend while preventing IDOR and privilege escalation."
+        ]
+    },
+    {
+        "name": "Backend Systems, Scaling & Resilience",
+        "children": [
+            "What are the key design considerations for building a backend that handles concurrent traffic (threading model, statelessness, connection pooling) and how would you tune it?",
+            "Explain how you would implement retries/timeouts/circuit breakers and what failure modes you’d simulate to validate resilience.",
+            "For senior-level scaling, propose an architecture to handle spikes (queueing, backpressure, caching layers) and show how you’d ensure correctness and observability across components."
+        ]
+    },
+    {
+        "name": "Databases & Data Modeling (SQL + Transactions)",
+        "children": [
+            "How do you model relationships and constraints in SQL (indexes, foreign keys, uniqueness) to support performant queries and data integrity?",
+            "Explain isolation levels and how transactions interact with concurrency; provide an example where you’d choose a specific isolation level.",
+            "Discuss strategies for schema evolution and minimizing downtime (migrations, backfills, dual writes/reads) and how you’d validate data consistency at scale."
+        ]
+    },
+    {
+        "name": "Fullstack State, Caching & Consistency",
+        "children": [
+            "Compare approaches for caching data (HTTP cache headers, client-side cache, server-side cache) and when you would use each.",
+            "Explain common state-management pitfalls in SPAs (stale state, race conditions, optimistic updates) and how you would mitigate them.",
+            "Design a consistency model for a feature with concurrent updates (optimistic UI + conflict resolution): what algorithm/strategy would you use and how would you test it?"
+        ]
+    },
+    {
+        "name": "DevOps, Observability & Testing at Scale",
+        "children": [
+            "What does a good CI pipeline for a fullstack project look like (linting, unit/integration/e2e, artifacts), and how do you keep it fast?",
+            "How would you set up observability (logs, metrics, tracing) to debug production issues effectively, including correlation between frontend and backend?",
+            "Explain how you would use load testing and chaos testing to validate capacity and failure behavior, and how you’d define success criteria and rollback strategies."
+        ]
+    }
+]

@@ -1,0 +1,65 @@
+[
+    {
+        "name": "HTTP, REST & Web Fundamentals",
+        "children": [
+            "What’s the difference between idempotent and non-idempotent HTTP methods? Give an example for PUT vs POST.",
+            "How do you implement pagination in a REST API (offset vs cursor)? What are the trade-offs?"
+        ]
+    },
+    {
+        "name": "Databases (SQL) & Data Modeling",
+        "children": [
+            "Explain the difference between a primary key, unique constraint, and foreign key. When would you use each?",
+            "How do indexes work in SQL, and when might adding an index hurt performance?"
+        ]
+    },
+    {
+        "name": "Backend Design & API Contracts",
+        "children": [
+            "What’s the purpose of an API contract (e.g., OpenAPI)? How does it help teams and tooling?",
+            "How would you design error responses for an API (status codes, error codes, message format)?"
+        ]
+    },
+    {
+        "name": "Caching & Performance Basics",
+        "children": [
+            "When would you use caching, and what are common cache invalidation strategies at a basic level?",
+            "What’s the difference between cache-aside and write-through caching? Which would you choose for a typical read-heavy endpoint and why?"
+        ]
+    },
+    {
+        "name": "Authentication & Authorization",
+        "children": [
+            "Explain the difference between authentication and authorization. How do JWTs fit into this?",
+            "How would you protect an API from common issues like IDOR (Insecure Direct Object Reference)?"
+        ]
+    },
+    {
+        "name": "Security Fundamentals (OWASP)",
+        "children": [
+            "What is SQL injection, and how do prepared statements prevent it?",
+            "Name a few ways to mitigate XSS and CSRF in a typical web app/backend setup."
+        ]
+    },
+    {
+        "name": "Concurrency, Threads & Async (Conceptual)",
+        "children": [
+            "What problems can occur with race conditions, and how do you prevent them at the application or DB level?",
+            "Explain the difference between blocking and non-blocking I/O. How does it affect server scalability?"
+        ]
+    },
+    {
+        "name": "Messaging & Background Jobs (Basics)",
+        "children": [
+            "What’s the difference between synchronous request/response and asynchronous processing (e.g., queues)?",
+            "When would you use a job queue (like for emails or report generation) vs doing the work in the HTTP request?"
+        ]
+    },
+    {
+        "name": "Testing, Observability & Debugging",
+        "children": [
+            "What’s the difference between unit, integration, and end-to-end tests? When should each be used?",
+            "How would you structure logging and metrics for debugging a production API (what to log, and why/where)?"
+        ]
+    }
+]

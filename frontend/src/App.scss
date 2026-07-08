@@ -1,0 +1,60 @@
+$bg: #0f172a;
+$card: #1e293b;
+$text: #f8fafc;
+$accent: #38bdf8;
+$success: #4ade80;
+$error: #f87171;
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: $bg;
+  color: $text;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.5rem;
+}
+
+.subtitle {
+  margin: 0 0 2rem;
+}
+
+.card {
+  background: $card;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  min-width: 280px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 1.1rem;
+    color: $accent;
+  }
+}
+
+.success {
+  color: $success;
+  font-weight: 600;
+}
+
+.error {
+  color: $error;
+  font-weight: 600;
+}
+
+.auth-card {
+  margin-top: 1rem;
+}

@@ -1,0 +1,50 @@
+[
+    {
+        "name": "JavaScript/TypeScript Fundamentals",
+        "children": [
+            "How do closures work in JavaScript, and how does that affect event handlers and asynchronous code?",
+            "Explain TypeScript’s structural typing vs nominal typing—when can two different interfaces be considered compatible?",
+            "Describe the differences between == and ===, and discuss common pitfalls with type coercion in real codebases."
+        ]
+    },
+    {
+        "name": "Node.js & Backend APIs (HTTP)",
+        "children": [
+            "In Express (or similar), how do middleware and routing order affect request handling?",
+            "Explain HTTP status codes commonly used for REST APIs (e.g., 400 vs 422, 401 vs 403).",
+            "How would you implement idempotency for a POST/PUT endpoint to safely handle retries?"
+        ]
+    },
+    {
+        "name": "Database Design & Querying (SQL/NoSQL)",
+        "children": [
+            "When would you choose an index, and what are the trade-offs (write performance, storage, read performance)?",
+            "Explain how normalization and denormalization affect consistency and performance; give an example scenario.",
+            "How do transactions, isolation levels, and race conditions impact correctness for concurrent updates?"
+        ]
+    },
+    {
+        "name": "Authentication & Authorization",
+        "children": [
+            "Differentiate authentication vs authorization; give examples of mechanisms for each.",
+            "How do you securely store and validate JWTs (including refresh tokens) and mitigate common risks (e.g., token theft)?",
+            "Design a role/permission model: what’s the difference between RBAC and ABAC, and how would you implement it efficiently?"
+        ]
+    },
+    {
+        "name": "System Design for Web Applications",
+        "children": [
+            "What factors influence choosing between synchronous vs asynchronous processing (e.g., queues)?",
+            "How would you design a file upload flow (chunking, retries, storage, and metadata) for a production app?",
+            "What strategies would you use to ensure cache correctness and prevent stale data issues (ETags, cache invalidation, versioning)?"
+        ]
+    },
+    {
+        "name": "Angular (Frontend)",
+        "children": [
+            "How does Angular change detection work (default vs OnPush), and how does it affect performance?",
+            "Explain how to manage state across components in Angular (services, RxJS, signals/subjects) and avoid unintended re-renders.",
+            "Describe a best-practice Angular architecture for large apps: feature modules vs standalone components, routing structure, and lazy loading strategy."
+        ]
+    }
+]

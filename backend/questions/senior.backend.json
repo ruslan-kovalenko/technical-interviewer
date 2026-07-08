@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Distributed Systems & Consistency",
+        "children": [
+            "What consistency models have you used in production (e.g., strong/eventual/causal), and how did you validate correctness under failures?",
+            "Design a system that needs idempotent writes and exactly-once side effects—what patterns would you use and why?",
+            "Describe a recent incident involving retries/timeouts/partial failures; how did you pinpoint root cause and redesign the failure handling?"
+        ]
+    },
+    {
+        "name": "Databases (SQL/NoSQL) & Performance Engineering",
+        "children": [
+            "How do you choose indexes and write query plans that stay performant as data grows (including cardinality/selectivity concerns)?",
+            "Explain how you handle migrations and schema evolution in large systems with backward compatibility and zero/low downtime.",
+            "Given a slow endpoint with uneven latency, what steps do you take (profiling, EXPLAIN/trace, locks/I/O), and how do you improve it without regressions?"
+        ]
+    },
+    {
+        "name": "Backend Architecture & Microservices/Modularity",
+        "children": [
+            "How do you draw boundaries for services to avoid chatty integrations and data ownership ambiguity?",
+            "What are your approaches to contract testing (schema/versioning) and preventing breaking changes in inter-service APIs?",
+            "Tell us about a service you re-architected (monolith→services or service refactor): what tradeoffs did you make and what measurable outcomes resulted?"
+        ]
+    },
+    {
+        "name": "Caching, Messaging & Async Workflows",
+        "children": [
+            "Where do you apply caching (read-through/write-through/TTL/invalidation), and how do you prevent stale/incorrect data?",
+            "Design an event-driven workflow: how do you ensure ordering where needed, handle duplicates, and achieve reliable processing?",
+            "Discuss a complex async pipeline you’ve built—how did you guarantee observability and correctness across retries, DLQs, and long-running sagas?"
+        ]
+    },
+    {
+        "name": "Security, AuthN/AuthZ & Secure Coding",
+        "children": [
+            "How do you implement secure authentication and authorization (e.g., OAuth2/OIDC, JWT pitfalls, RBAC/ABAC) in backend systems?",
+            "What are common security issues in backend services (injection, SSRF, deserialization, secrets management), and how do you prevent them?",
+            "Describe how you performed a security review/threat modeling on a system you owned—what were top risks and mitigations you implemented?"
+        ]
+    },
+    {
+        "name": "Observability, Reliability & Incident Response",
+        "children": [
+            "What metrics/logs/traces do you instrument for backend services, and how do you choose high-signal alerts?",
+            "How do you debug production issues using distributed tracing and correlation IDs without overwhelming the system?",
+            "Walk through an outage or near-miss: detection, mitigation, postmortem actions, and how you ensured the fix reduced recurrence."
+        ]
+    }
+]

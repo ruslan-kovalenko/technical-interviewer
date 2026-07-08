@@ -1,0 +1,48 @@
+[
+    {
+        "name": "JavaScript & TypeScript fundamentals",
+        "children": [
+            "How do `let/const` differ from `var`, and what are typical pitfalls with closures and the TDZ?",
+            "Explain how arrow functions differ from regular functions in terms of `this`, `arguments`, and `new`—give an example.",
+            "In TypeScript, when would you use generics vs union types vs interfaces, and how does that affect type inference?"
+        ]
+    },
+    {
+        "name": "Vue.js (2 topics)",
+        "children": [
+            "In Vue 3, how do `ref` and `reactive` differ, and how does reactivity tracking work with template rendering?",
+            "Describe when to use `computed` vs `watch` in Vue—include an example where the choice matters for performance or correctness."
+        ]
+    },
+    {
+        "name": "Vue.js (2 topics)",
+        "children": [
+            "How do you structure state management in Vue 3 (e.g., local state, composables, or Pinia), and what are the trade-offs?",
+            "Explain how to implement and optimize a list rendering in Vue (keys, virtual scrolling) to avoid common UI bugs and performance issues."
+        ]
+    },
+    {
+        "name": "HTML/CSS & responsive layout",
+        "children": [
+            "How do CSS Flexbox and Grid differ for page layouts, and when would you prefer one over the other?",
+            "What are common accessibility considerations for semantic HTML and form controls (e.g., labels, ARIA, keyboard navigation)?",
+            "Explain how you’d implement responsive typography and layout (media queries vs container queries) and why you might prefer one approach."
+        ]
+    },
+    {
+        "name": "Performance & optimization",
+        "children": [
+            "What are the biggest practical causes of slow web pages (rendering, network, JS execution), and how do you diagnose them with DevTools?",
+            "Explain how and when to use code-splitting (dynamic `import()`), caching headers, and image optimization in a real app.",
+            "How do you measure and reduce re-rendering costs in a component-based UI (memoization, selectors, avoiding unnecessary state updates)?"
+        ]
+    },
+    {
+        "name": "Networking, security & testing basics",
+        "children": [
+            "What is CORS, why does it happen, and how does it interact with `fetch` requests?",
+            "Explain common frontend security risks (XSS, CSRF) and specific mitigations (sanitization, CSP, same-site cookies).",
+            "How would you test a Vue component that fetches data (unit vs integration)—what tools/methods would you use and what would you assert?"
+        ]
+    }
+]

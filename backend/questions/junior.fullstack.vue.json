@@ -1,0 +1,65 @@
+[
+    {
+        "name": "Core JavaScript (ES6+, async/await, event loop)",
+        "children": [
+            "Explain the event loop and how microtasks (Promise callbacks) differ from macrotasks (setTimeout).",
+            "What are closures in JavaScript, and give a real example of how you’d use them in a frontend or backend feature."
+        ]
+    },
+    {
+        "name": "TypeScript for Fullstack",
+        "children": [
+            "What’s the difference between interface and type, and when would you choose one over the other?",
+            "Explain how TypeScript handles type narrowing (e.g., typeof, in, instanceof) and why it helps prevent runtime bugs."
+        ]
+    },
+    {
+        "name": "Frontend Fundamentals (HTML/CSS/Accessibility)",
+        "children": [
+            "How do semantic HTML tags improve accessibility and SEO compared to div-based layouts?",
+            "What are common accessibility checks you’d do for a component (e.g., keyboard navigation, ARIA, focus states)?"
+        ]
+    },
+    {
+        "name": "Backend Basics (REST, HTTP, APIs)",
+        "children": [
+            "Explain REST conventions: resources, HTTP methods, and status codes (e.g., 200 vs 201 vs 204).",
+            "How do you design request/response payloads and validate inputs on the server (basic approach for a junior dev)?"
+        ]
+    },
+    {
+        "name": "Node.js & Databases (SQL/NoSQL basics)",
+        "children": [
+            "What’s the difference between SQL and NoSQL databases, and when might you prefer each?",
+            "How would you structure basic CRUD operations and handle errors/edge cases (e.g., missing records, unique constraints)?"
+        ]
+    },
+    {
+        "name": "Authentication & Security",
+        "children": [
+            "Compare session-based auth vs JWT: where are tokens stored and what are typical security tradeoffs?",
+            "What security measures would you implement for a login endpoint (password hashing, rate limiting, CSRF/XSS considerations)?"
+        ]
+    },
+    {
+        "name": "Testing & Debugging",
+        "children": [
+            "What’s the difference between unit, integration, and end-to-end tests, and what would you test in each category?",
+            "Name a practical debugging approach for a failing API call in the browser (what tools/steps you’d use)."
+        ]
+    },
+    {
+        "name": "Vue.js Fundamentals (exactly one of two Vue topics)",
+        "children": [
+            "How do Vue components communicate (props, events, and v-model) and when would you use each?",
+            "What is reactivity in Vue—how does Vue detect changes, and what are common pitfalls (e.g., mutating arrays/objects)?"
+        ]
+    },
+    {
+        "name": "Vue State, Routing & Performance (exactly second Vue topic)",
+        "children": [
+            "Explain how to manage application state in Vue (local state vs store pattern) and when global state is appropriate.",
+            "How do you optimize Vue performance (e.g., keying lists, avoiding unnecessary renders, lazy loading) in a real app?"
+        ]
+    }
+]

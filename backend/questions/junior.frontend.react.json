@@ -1,0 +1,65 @@
+[
+    {
+        "name": "React Fundamentals & Hooks",
+        "children": [
+            "What are React Hooks, and how do useState and useEffect differ in purpose?",
+            "Explain how to avoid common mistakes with useEffect dependencies (what happens if the dependency array is incorrect?)."
+        ]
+    },
+    {
+        "name": "React Rendering, State Management & Performance",
+        "children": [
+            "How do keys in lists affect React reconciliation, and what issues can occur if keys are missing or unstable?",
+            "Describe strategies to prevent unnecessary re-renders (e.g., memoization, useMemo/useCallback) and when they’re appropriate."
+        ]
+    },
+    {
+        "name": "HTML & Accessibility (a11y)",
+        "children": [
+            "What are semantic HTML elements and why do they matter for accessibility and SEO?",
+            "Give examples of how you would improve accessibility for a custom button/input (ARIA roles, focus states, keyboard support)."
+        ]
+    },
+    {
+        "name": "CSS Layout & Responsive Design",
+        "children": [
+            "Compare Flexbox vs CSS Grid: when would you choose one over the other?",
+            "How would you approach responsive design for a complex layout (media queries, fluid units, breakpoints)?"
+        ]
+    },
+    {
+        "name": "JavaScript Core Concepts (ES6+)",
+        "children": [
+            "Explain the difference between var, let, and const, including scope behavior.",
+            "What are closures, and how can they be useful (e.g., in callbacks or event handlers)?"
+        ]
+    },
+    {
+        "name": "TypeScript Basics",
+        "children": [
+            "What problem does TypeScript solve compared to plain JavaScript, and what does static typing help with?",
+            "Explain the difference between interface and type in TypeScript, and when you might prefer each."
+        ]
+    },
+    {
+        "name": "Browser APIs & Networking Basics",
+        "children": [
+            "How does the browser handle CORS, and what kinds of requests can trigger CORS issues?",
+            "Explain the lifecycle of a request in the browser (fetch/XHR), including common status codes and error handling."
+        ]
+    },
+    {
+        "name": "Client-side State, Forms & Validation",
+        "children": [
+            "How would you manage form state in a React component (controlled vs uncontrolled inputs)?",
+            "Describe client-side validation strategies and how you would surface validation errors to users accessibly."
+        ]
+    },
+    {
+        "name": "Testing, Debugging & Build Tooling",
+        "children": [
+            "What’s the difference between unit tests and integration tests in frontend, and when would you use each?",
+            "How would you debug a UI issue using browser DevTools (network tab, console, performance, React-specific tools)?"
+        ]
+    }
+]

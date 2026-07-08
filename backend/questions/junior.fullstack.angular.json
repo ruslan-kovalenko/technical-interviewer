@@ -1,0 +1,65 @@
+[
+    {
+        "name": "HTML/CSS & Responsive Layout",
+        "children": [
+            "How does CSS specificity work, and how do you override styles reliably?",
+            "Explain the difference between Flexbox and CSS Grid, and when would you choose each?"
+        ]
+    },
+    {
+        "name": "JavaScript Fundamentals & TypeScript Basics",
+        "children": [
+            "What are closures in JavaScript, and can you give a real-world example of where they’re useful?",
+            "Explain the difference between var, let, and const, including how scope affects them."
+        ]
+    },
+    {
+        "name": "Networking & HTTP Basics",
+        "children": [
+            "What is the difference between GET and POST, and what are typical use cases for each?",
+            "Explain what CORS is and how the browser enforces it (high-level)."
+        ]
+    },
+    {
+        "name": "Node.js / Backend Basics (REST)",
+        "children": [
+            "What is middleware in Express, and how does it fit into the request lifecycle?",
+            "Explain RESTful API principles and how you would design endpoints for a simple resource (e.g., 'tasks')."
+        ]
+    },
+    {
+        "name": "Databases & Data Modeling",
+        "children": [
+            "What is the difference between SQL and NoSQL, and when might you choose one over the other?",
+            "Explain normalization briefly and why it matters (at a junior level)."
+        ]
+    },
+    {
+        "name": "Authentication & Authorization",
+        "children": [
+            "What’s the difference between authentication and authorization?",
+            "Explain how sessions and JWTs work conceptually and when you might prefer each."
+        ]
+    },
+    {
+        "name": "Testing & Debugging",
+        "children": [
+            "What’s the difference between unit, integration, and end-to-end tests?",
+            "How would you approach debugging a failing API request end-to-end (frontend + backend)?"
+        ]
+    },
+    {
+        "name": "Version Control & Collaboration (Git)",
+        "children": [
+            "What is the difference between git merge and git rebase, and when would you use each?",
+            "Explain how you’d resolve merge conflicts and ensure the changes are correct."
+        ]
+    },
+    {
+        "name": "Angular (exactly two topics)",
+        "children": [
+            "What are Angular components, and how does data flow from parent to child using @Input and events using @Output?",
+            "Explain what RxJS Observables are in Angular and how they relate to async operations (e.g., HttpClient)."
+        ]
+    }
+]

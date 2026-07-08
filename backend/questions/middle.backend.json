@@ -1,0 +1,50 @@
+[
+    {
+        "name": "API & Backend Architecture",
+        "children": [
+            "How would you design a RESTful API for a typical resource (e.g., Orders) including pagination, filtering, and idempotency?",
+            "Explain the trade-offs between monolith, modular monolith, and microservices for a CRUD-heavy backend. What criteria would you use?",
+            "Describe how you would structure an API service for maintainability (controllers/services/repositories, versioning strategy, dependency boundaries)."
+        ]
+    },
+    {
+        "name": "Databases (SQL/NoSQL) & Data Modeling",
+        "children": [
+            "Given a relational schema for users, roles, and permissions, how would you model many-to-many relationships and enforce constraints?",
+            "How do you design indexes for a table where queries filter by multiple columns and sort by a timestamp? Explain how you’d validate with query plans.",
+            "Compare normalization vs denormalization for performance. When would you choose each, and how would you avoid data anomalies."
+        ]
+    },
+    {
+        "name": "Transactions, Consistency & Concurrency",
+        "children": [
+            "What is the difference between ACID guarantees and transaction isolation levels (read committed vs repeatable read vs serializable)?",
+            "Describe a real scenario where you need transactions (e.g., money transfer). How do you prevent partial updates and ensure correctness?",
+            "How would you handle race conditions and concurrency for operations like “place order” or “update inventory” (locking, optimistic concurrency, idempotency keys)?"
+        ]
+    },
+    {
+        "name": "Caching & Performance Optimization",
+        "children": [
+            "When and how would you use caching (in-memory, Redis, CDN)? What are common cache invalidation strategies?",
+            "Explain the difference between cache-aside and write-through/write-back patterns. Include a concrete example.",
+            "How would you diagnose a slow API endpoint (profiling, DB/Redis bottlenecks, query optimization, batching) and measure improvements?"
+        ]
+    },
+    {
+        "name": "Messaging, Background Jobs & Reliability",
+        "children": [
+            "What’s the difference between synchronous request/response and asynchronous messaging/queues? When would you choose each?",
+            "How do you implement background jobs safely (retries, dead-letter queues, idempotency, at-least-once vs exactly-once semantics)?",
+            "Design a pipeline using a queue and workers to process events reliably. How would you ensure ordering/consistency when required?"
+        ]
+    },
+    {
+        "name": "Security, AuthN/AuthZ & Secure Coding",
+        "children": [
+            "Explain how you would implement authentication with JWT or sessions. What are the security pitfalls (expiry, storage, signing)?",
+            "How do you perform authorization (RBAC/ABAC) for endpoints? How would you prevent privilege escalation?",
+            "Describe how you would secure an API against common threats: SQL injection/ORM risks, SSRF, CSRF, CORS misconfig, and rate limiting."
+        ]
+    }
+]

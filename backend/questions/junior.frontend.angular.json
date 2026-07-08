@@ -1,0 +1,65 @@
+[
+    {
+        "name": "HTML & Accessibility Basics",
+        "children": [
+            "What are semantic HTML elements, and why are they important for SEO and accessibility?",
+            "Explain the difference between aria-label and aria-labelledby. When would you use each?"
+        ]
+    },
+    {
+        "name": "CSS Fundamentals (Layout & Responsive)",
+        "children": [
+            "How does Flexbox differ from CSS Grid, and when would you choose one over the other?",
+            "What techniques do you use to make layouts responsive (e.g., media queries, relative units), and why?"
+        ]
+    },
+    {
+        "name": "JavaScript Essentials (ES6+)",
+        "children": [
+            "Explain the difference between var, let, and const. What scoping rules apply?",
+            "What is the event loop, and how do promises affect asynchronous execution?"
+        ]
+    },
+    {
+        "name": "TypeScript for Frontend",
+        "children": [
+            "What problem does TypeScript solve compared to plain JavaScript?",
+            "When would you use interfaces vs types in TypeScript, and what are key differences?"
+        ]
+    },
+    {
+        "name": "Angular Fundamentals",
+        "children": [
+            "What are Angular components, modules, and templates, and how do they fit together?",
+            "Explain Angular change detection: what triggers it, and how does OnPush differ from Default?"
+        ]
+    },
+    {
+        "name": "Angular Forms & State Handling",
+        "children": [
+            "What is the difference between template-driven and reactive forms in Angular?",
+            "How do you validate forms in Angular, and what are common built-in validators?"
+        ]
+    },
+    {
+        "name": "HTTP & Web Performance",
+        "children": [
+            "Explain the difference between GET and POST, and when each should be used.",
+            "How do you optimize web performance (e.g., caching, lazy loading, minimizing assets) and why do they help?"
+        ]
+    },
+    {
+        "name": "Testing & Debugging",
+        "children": [
+            "What are unit tests vs integration tests, and what should each typically cover?",
+            "How do you debug frontend issues using browser DevTools (e.g., breakpoints, network tab, performance)?"
+        ]
+    },
+    {
+        "name": "Security & Safe UI Practices",
+        "children": [
+            "What is XSS, and how do you prevent it in a frontend application?",
+            "Explain CORS in simple terms. Why might a frontend request fail due to CORS?"
+        ]
+    }
+]

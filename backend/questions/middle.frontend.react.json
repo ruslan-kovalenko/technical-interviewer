@@ -1,0 +1,50 @@
+[
+    {
+        "name": "React & Ecosystem (state, hooks, performance)",
+        "children": [
+            "Explain how React Hooks work under the hood (state, effects) and when a re-render is triggered.",
+            "Describe strategies to optimize React performance (memoization, preventing unnecessary renders, code-splitting).",
+            "Walk through a real example where you used React Query/Redux/Zustand and explain the trade-offs vs. simpler state management."
+        ]
+    },
+    {
+        "name": "React & TypeScript integration",
+        "children": [
+            "How do you type React components and event handlers with TypeScript (including generics for reusable components)?",
+            "What are common pitfalls with typing useState/useEffect and how do you avoid runtime bugs?",
+            "Explain how you type API responses (DTOs, zod/io-ts) and handle loading/error states cleanly in React."
+        ]
+    },
+    {
+        "name": "JavaScript (language fundamentals & async)",
+        "children": [
+            "What is the difference between var, let, and const, and how does scope affect behavior?",
+            "Explain the event loop and the difference between microtasks (Promises) and macrotasks (setTimeout).",
+            "How would you debounce/throttle an async function to avoid race conditions and stale results?"
+        ]
+    },
+    {
+        "name": "HTML/CSS (layout & rendering)",
+        "children": [
+            "Explain the CSS box model and the difference between content-box and border-box.",
+            "What are the key differences between Flexbox and CSS Grid, and when would you choose each?",
+            "Describe how you would implement an accessible, responsive layout with modern CSS (including breakpoints and container queries if relevant)."
+        ]
+    },
+    {
+        "name": "Web performance (Core Web Vitals)",
+        "children": [
+            "What are Core Web Vitals and why do they matter for user experience?",
+            "How do you reduce bundle size in a frontend app (tree-shaking, code splitting, lazy loading)?",
+            "Design a performance troubleshooting plan: how would you identify and fix a slow LCP or high TBT using real metrics?"
+        ]
+    },
+    {
+        "name": "API communication, auth & security basics",
+        "children": [
+            "Explain how CORS works and what typical misconfigurations look like.",
+            "What is the difference between cookies and localStorage for authentication, and what risks come with each?",
+            "How would you secure a frontend against common issues (XSS/CSRF) while integrating with a backend using tokens/cookies?"
+        ]
+    }
+]

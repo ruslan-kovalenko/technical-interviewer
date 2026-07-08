@@ -1,0 +1,50 @@
+[
+    {
+        "name": "React (UI, state, performance)",
+        "children": [
+            "How do you decide between state, derived state, and server state in React (e.g., Query/SWR), and how does that affect re-render behavior?",
+            "Explain how you would optimize a complex React app to reduce unnecessary renders (memoization, stable references, virtualization, profiling).",
+            "Describe a real production issue you debugged in React (e.g., rendering loop, hydration mismatch, stale closures) and how you confirmed the root cause."
+        ]
+    },
+    {
+        "name": "React (architecture, testing, and data flow)",
+        "children": [
+            "What patterns do you use for component composition and state lifting to avoid prop drilling in large React apps, and when do you introduce context or state management libraries?",
+            "How do you test React components (unit/integration/e2e) with confidence—what do you mock vs. what do you keep real (MSW, React Testing Library)?",
+            "Describe an approach for designing robust client-side data fetching and caching in React apps (pagination, invalidation, optimistic updates)."
+        ]
+    },
+    {
+        "name": "System design & scalability",
+        "children": [
+            "Design a REST/GraphQL API for a multi-tenant SaaS product with authentication, authorization, and rate limiting. What would your core services/endpoints be?",
+            "How would you design for horizontal scalability and resilience (timeouts, retries, circuit breakers, bulkheads) in a distributed system?",
+            "Explain how you would choose between synchronous vs asynchronous communication (queues/events) for a feature like notifications, and how you ensure ordering and idempotency."
+        ]
+    },
+    {
+        "name": "Backend architecture & APIs",
+        "children": [
+            "How do you structure backend codebases (modules, services, controllers) to keep boundaries clear and avoid tight coupling?",
+            "What are your practices for designing versioned APIs and handling backward compatibility (schemas, contracts, feature flags)?",
+            "Discuss how you would implement secure multi-tenant authorization (RBAC/ABAC), audit logging, and least-privilege checks across microservices."
+        ]
+    },
+    {
+        "name": "Database, data modeling & performance",
+        "children": [
+            "How do you model entities/relationships (SQL vs NoSQL) for features with complex queries and evolving requirements?",
+            "Explain how you approach database performance investigations: indexes, query plans, migrations, and dealing with N+1 patterns or inefficient aggregations.",
+            "Describe a scenario where you performed a live database migration with minimal downtime—how did you ensure correctness and manage rollback/consistency?"
+        ]
+    },
+    {
+        "name": "Cloud, DevOps, and observability",
+        "children": [
+            "What CI/CD pipeline would you set up for a fullstack app and why (tests, linting, builds, deployment strategies)?",
+            "How do you implement observability (metrics, logs, distributed tracing) and what dashboards/alerts would you add first for a production system?",
+            "Describe how you handle incident response for a critical outage—triage steps, identifying blast radius, mitigation, and postmortem learnings."
+        ]
+    }
+]

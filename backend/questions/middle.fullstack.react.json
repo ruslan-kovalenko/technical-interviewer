@@ -1,0 +1,50 @@
+[
+    {
+        "name": "React & Frontend Fundamentals",
+        "children": [
+            "How do React state updates work (setState/state hooks), and what’s the difference between controlled vs uncontrolled components?",
+            "Explain reconciliation: how keys in lists affect rendering performance and correctness in React.",
+            "Describe common performance optimizations in React (memoization, useMemo/useCallback, lazy/Suspense) and when each is appropriate."
+        ]
+    },
+    {
+        "name": "Advanced React Patterns (Routing, Data, State)",
+        "children": [
+            "What are best practices for client-side routing (e.g., React Router) and handling loading/error states during route transitions?",
+            "How would you design a data-fetching layer in React (caching, retries, invalidation) without tightly coupling UI to API calls?",
+            "When should you use a global state solution (Context/Redux/Zustand), and how do you avoid unnecessary re-renders?"
+        ]
+    },
+    {
+        "name": "TypeScript & JavaScript Core",
+        "children": [
+            "Explain the difference between '==' and '===' and how type coercion can lead to bugs.",
+            "What are closures, and give a practical example of how closures are used in real apps.",
+            "How would you model API responses and shared domain types with TypeScript (e.g., discriminated unions) to ensure type-safe UI logic?"
+        ]
+    },
+    {
+        "name": "Node.js, APIs & Backend Fundamentals",
+        "children": [
+            "Explain the request/response lifecycle in a typical Node.js HTTP server (or Express).",
+            "What’s the difference between synchronous and asynchronous code in Node.js, and how do Promises/async-await work?",
+            "How would you design an API layer with validation, error handling, and consistent response shapes (status codes + error format)?"
+        ]
+    },
+    {
+        "name": "Databases (SQL) & Data Modeling",
+        "children": [
+            "What is the difference between a primary key and a foreign key, and how do they affect integrity?",
+            "Explain normalization vs denormalization and when denormalization can be beneficial.",
+            "How would you model and query a many-to-many relationship with proper indexing to keep reads fast under load?"
+        ]
+    },
+    {
+        "name": "System Design Basics (Scalability & Reliability)",
+        "children": [
+            "What does stateless vs stateful mean in backend services, and why does it matter for scaling?",
+            "Explain what idempotency is and where it’s important in APIs (e.g., retries).",
+            "Sketch a design for a simple feature (e.g., creating orders with payments): what components, data flow, and failure handling would you include?"
+        ]
+    }
+]

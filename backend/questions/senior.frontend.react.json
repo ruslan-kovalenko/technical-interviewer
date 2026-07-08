@@ -1,0 +1,50 @@
+[
+    {
+        "name": "React & Frontend Architecture",
+        "children": [
+            "Explain how React rendering works (reconciliation, reconciliation heuristics, when re-renders happen) and how you’d diagnose a performance issue.",
+            "Design an application state strategy (local state vs context vs state management like Redux/Zustand). When would you use each, and how do you keep it maintainable?",
+            "How do you structure React components and data-fetching layers (e.g., hooks, service layer, caching) for scalability and testability in a large codebase?"
+        ]
+    },
+    {
+        "name": "React Performance & Advanced Patterns",
+        "children": [
+            "Describe the trade-offs between useMemo/useCallback and when memoization is actually beneficial.",
+            "How would you detect and prevent unnecessary re-renders (React DevTools Profiler, memoization, stable references)?",
+            "Propose a strategy for server-state management (e.g., React Query/SWR): caching, invalidation, retries, and avoiding stale UI during transitions."
+        ]
+    },
+    {
+        "name": "TypeScript for Frontend",
+        "children": [
+            "What are key differences between type assertions and type narrowing? Provide an example with runtime checks.",
+            "How do you model component props and generics to get strong type safety without overcomplicating the API?",
+            "Explain strategies for typing API responses (schemas, validation, inference) and ensuring end-to-end type safety (from fetch to UI)."
+        ]
+    },
+    {
+        "name": "Accessibility (a11y)",
+        "children": [
+            "What are the most common accessibility mistakes in React apps and how do you avoid them?",
+            "Explain how to correctly use ARIA roles/attributes and when you should not use ARIA.",
+            "How would you audit and fix an app for keyboard/screen-reader usability, including focus management, semantic structure, and live regions?"
+        ]
+    },
+    {
+        "name": "Web Performance Engineering",
+        "children": [
+            "Explain the critical rendering path and how you’d measure it in real user conditions.",
+            "What are practical ways to reduce JavaScript bundle size and improve load performance?",
+            "Design a performance plan including Core Web Vitals (LCP/INP/CLS): instrumentation, budget enforcement, and iterative optimization."
+        ]
+    },
+    {
+        "name": "Testing Strategy (Unit/Integration/E2E)",
+        "children": [
+            "Differentiate unit, integration, and end-to-end testing for frontend apps; when would you choose each?",
+            "How would you test React components that depend on APIs (mocking, MSW, stubs) without making tests brittle?",
+            "Propose a comprehensive testing pyramid and CI strategy for a senior-level codebase, including flaky-test mitigation and coverage metrics."
+        ]
+    }
+]

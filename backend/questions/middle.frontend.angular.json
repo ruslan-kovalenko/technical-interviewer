@@ -1,0 +1,49 @@
+[
+    {
+        "name": "Frontend Fundamentals (HTML/CSS/JS)",
+        "children": [
+            "How does the browser’s rendering pipeline work (DOM/CSSOM/layout/paint/compositing) and what can block rendering?",
+            "Explain the difference between CSS Flexbox and Grid and give an example of when you’d choose each.",
+            "What are common causes of layout thrashing/reflows in JavaScript, and how can you avoid them?"
+        ]
+    },
+    {
+        "name": "JavaScript & Performance",
+        "children": [
+            "Explain closures and give a real-world example of where they’re useful.",
+            "What’s the difference between event bubbling and capturing? How do you stop propagation?",
+            "How would you profile and improve a sluggish frontend experience (e.g., long tasks, hydration/JS execution, image loading)?"
+        ]
+    },
+    {
+        "name": "Accessibility & UX",
+        "children": [
+            "What makes a form accessible (labels, error messages, focus management)?",
+            "Explain ARIA roles/states vs native HTML semantics—when would you avoid ARIA?",
+            "How do you design keyboard navigation and focus order for a complex component (modal, dropdown, tabs)?"
+        ]
+    },
+    {
+        "name": "Network, Security & Reliability",
+        "children": [
+            "What is CORS and when do you need to configure it?",
+            "Explain XSS and at least two ways to prevent it in a frontend app.",
+            "How would you handle authentication securely in a SPA (tokens vs cookies) and protect against CSRF/XSS?"
+        ]
+    },
+    {
+        "name": "State Management, Testing & Debugging",
+        "children": [
+            "What’s the difference between controlled and uncontrolled inputs in React/Angular-style forms?",
+            "How do you write unit tests for UI logic (mocking, test doubles, DOM assertions)?",
+            "Describe a strategy for managing app state in a medium-large frontend (local state vs global store) and keeping it testable."
+        ]
+    },
+    {
+        "name": "Angular (exactly two topics)",
+        "children": [
+            "How do Angular change detection strategies (Default vs OnPush) affect performance and when would you choose OnPush?",
+            "Explain Angular forms (Template-driven vs Reactive): validation, async validators, and how to handle dynamic fields."
+        ]
+    }
+]

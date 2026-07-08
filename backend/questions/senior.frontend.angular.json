@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Advanced JavaScript & TypeScript (closures, async, typing, runtime vs compile-time)",
+        "children": [
+            "Explain how event loop, microtasks, and macrotasks affect async/await execution order.",
+            "Describe strategies for preventing runtime bugs with TypeScript (e.g., discriminated unions, exhaustive checks, generics, type guards).",
+            "In a complex Reactivity/State-heavy app, how would you design a type-safe state model and actions to avoid invalid transitions?"
+        ]
+    },
+    {
+        "name": "Performance Engineering (rendering, bundles, profiling, web vitals)",
+        "children": [
+            "How do you profile and reduce main-thread work (e.g., Long Tasks), and what tradeoffs do you consider?",
+            "Explain techniques to reduce bundle size and improve load performance (code splitting, lazy loading, tree-shaking), including Angular-specific considerations.",
+            "When performance regresses in production, how would you debug it end-to-end (client profiling, telemetry, correlation IDs, build diffs)?"
+        ]
+    },
+    {
+        "name": "Browser & Network Fundamentals (HTTP, caching, security basics)",
+        "children": [
+            "Compare HTTP caching strategies (Cache-Control, ETags) and explain how they impact revalidation and performance.",
+            "Describe CORS, CSRF, and common security pitfalls in SPAs; include how you’d mitigate them in an Angular app.",
+            "Design a resilient API consumption layer for intermittent connectivity: retry policies, idempotency, backoff, and offline-safe UX."
+        ]
+    },
+    {
+        "name": "Frontend Architecture & State Management (scalability, patterns, testing)",
+        "children": [
+            "When would you choose state management patterns like Redux/NGRX/Signals, and how do you structure feature modules?",
+            "Explain how you design component boundaries and data flow to avoid prop drilling and tight coupling; include testing approach.",
+            "Walk through how you’d implement event-driven UI flows with predictable state, including side-effects handling and how you’d test them (unit/integration/e2e)."
+        ]
+    },
+    {
+        "name": "Accessibility & UX Engineering (WCAG, interaction, semantics)",
+        "children": [
+            "How do you ensure accessibility for dynamic UI (ARIA live regions, focus management) and what tools/checks do you use?",
+            "Explain keyboard navigation strategy and focus trapping in modal dialogs; mention common failure modes.",
+            "In an enterprise app with multiple UI libraries, how would you enforce accessibility standards via linting, design system constraints, and CI checks?"
+        ]
+    },
+    {
+        "name": "Angular (architecture, RxJS, change detection, testing)",
+        "children": [
+            "Explain Angular change detection strategies (Default vs OnPush) and how to verify you’re not causing unnecessary re-renders.",
+            "How do you structure RxJS streams in Angular for memory safety (takeUntil, async pipe), cancellation, and error handling?",
+            "Design a reusable Angular data-access layer (services + interceptors) with caching and deduplication; how would you test it thoroughly?"
+        ]
+    }
+]

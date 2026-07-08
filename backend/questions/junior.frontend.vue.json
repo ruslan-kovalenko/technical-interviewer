@@ -1,0 +1,65 @@
+[
+    {
+        "name": "HTML & Semantics",
+        "children": [
+            "What are semantic HTML elements and when should you use them (e.g., header, nav, main, section, article)?",
+            "Explain the difference between block, inline, and inline-block elements and how that affects layout."
+        ]
+    },
+    {
+        "name": "CSS Fundamentals & Layout",
+        "children": [
+            "How do Flexbox and CSS Grid differ, and when would you choose one over the other?",
+            "What is the box model (content/padding/border/margin), and how does box-sizing: border-box change sizing behavior?"
+        ]
+    },
+    {
+        "name": "Responsive Design & Accessibility",
+        "children": [
+            "What strategies do you use to make a page responsive (media queries, relative units, mobile-first)?",
+            "How do ARIA attributes and semantic HTML improve accessibility, and what are common pitfalls?"
+        ]
+    },
+    {
+        "name": "JavaScript Core for Frontend",
+        "children": [
+            "Explain the difference between == and ===, and why === is preferred.",
+            "What are closures in JavaScript and give a practical example of how they’re useful in UI code."
+        ]
+    },
+    {
+        "name": "TypeScript Basics",
+        "children": [
+            "What is the difference between interfaces and types in TypeScript, and when would you use each?",
+            "Explain generics with a simple example scenario relevant to frontend development."
+        ]
+    },
+    {
+        "name": "Networking & HTTP",
+        "children": [
+            "What is the difference between GET and POST, and how does idempotency relate to them?",
+            "Explain CORS at a high level and what typical fixes exist (server headers, proxy)."
+        ]
+    },
+    {
+        "name": "Performance & Best Practices",
+        "children": [
+            "How can you reduce JavaScript bundle size and improve loading performance (e.g., code splitting, caching)?",
+            "What tools and metrics would you use to debug frontend performance issues (e.g., Lighthouse, Web Vitals)?"
+        ]
+    },
+    {
+        "name": "State Management & UI Patterns",
+        "children": [
+            "What is the difference between local component state and shared/global state, and how do you decide what goes where?",
+            "Explain controlled vs uncontrolled inputs and when each approach is appropriate."
+        ]
+    },
+    {
+        "name": "Vue.js Fundamentals",
+        "children": [
+            "What is the difference between props, data, and computed in a Vue component, and when should you use each?",
+            "Explain component communication in Vue (parent-to-child via props, child-to-parent via events, and alternatives like provide/inject)."
+        ]
+    }
+]

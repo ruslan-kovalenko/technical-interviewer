@@ -1,0 +1,48 @@
+[
+    {
+        "name": "Angular (Frontend framework)",
+        "children": [
+            "How do you architect a large Angular application (feature modules vs standalone components, lazy loading, routing strategy)?",
+            "Explain change detection in Angular: OnPush vs Default, how to avoid unnecessary re-renders, and how to debug performance issues."
+        ]
+    },
+    {
+        "name": "Angular Forms & RxJS integration",
+        "children": [
+            "Compare Reactive Forms vs Template-driven forms; when would you choose each and how do you structure complex validation?",
+            "Describe best practices for handling async form validation with RxJS (switchMap/debounceTime), cancellation, and avoiding race conditions."
+        ]
+    },
+    {
+        "name": "System Design (Fullstack)",
+        "children": [
+            "Design a REST API for a multi-tenant application: auth model, data partitioning strategy, and how you’d version endpoints safely.",
+            "How would you design end-to-end reliability for a critical workflow (idempotency, retries, timeouts, dead-letter queues, and monitoring)?",
+            "Propose a scalable architecture for real-time features (WebSockets/SSE): connection lifecycle, horizontal scaling, and state consistency."
+        ]
+    },
+    {
+        "name": "Backend Architecture & APIs",
+        "children": [
+            "How do you model domain logic and persistence boundaries (DDD-ish layering, repository patterns, transaction management)?",
+            "Explain pagination, filtering, and sorting strategies in APIs (cursor vs offset), and trade-offs for performance.",
+            "What are robust approaches to security hardening for APIs (rate limiting, schema validation, authz checks, avoiding IDOR) in a production system?"
+        ]
+    },
+    {
+        "name": "Authentication & Authorization",
+        "children": [
+            "Compare OAuth2 vs OpenID Connect vs session-based auth; when would you use each in modern web apps?",
+            "Describe how you would implement fine-grained authorization (RBAC/ABAC) and enforce it consistently across backend and frontend.",
+            "How do you handle security concerns for token-based auth at scale (refresh tokens, rotation, token revocation, XSS/CSRF mitigation)?"
+        ]
+    },
+    {
+        "name": "Performance, Observability & Debugging",
+        "children": [
+            "How do you identify and fix frontend performance bottlenecks (bundle size, rendering hotspots, network waterfalls)?",
+            "What backend metrics and logs would you instrument for diagnosing production incidents (SLIs/SLOs, tracing, correlation IDs)?",
+            "Discuss how you’d perform distributed tracing across frontend → API → services, including context propagation and selecting sampling strategies."
+        ]
+    }
+]

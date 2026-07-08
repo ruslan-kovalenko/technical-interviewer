@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Frontend & Vue (exactly 2 topics)",
+        "children": [
+            "How do Vue 3 reactivity and the Composition API differ from the Options API, and when would you use each?",
+            "Walk through a real scenario: designing a reusable component with props/emits and slot-based composition—how do you prevent prop drilling and keep state predictable?",
+            "Explain how to optimize Vue rendering performance (e.g., computed vs watch, v-if vs v-show, key usage, memoization patterns)."
+        ]
+    },
+    {
+        "name": "Vue Architecture: state, routing, and data fetching",
+        "children": [
+            "In a Vue 3 app, what are the trade-offs between state management via Pinia vs lifting state up vs local component state?",
+            "How do you structure API calls and error/loading states (e.g., using composables, interceptors, or libraries like axios/fetch wrappers) to keep code maintainable?",
+            "Describe how you would implement route-based code splitting and handle authentication/guards in a Vue SPA."
+        ]
+    },
+    {
+        "name": "JavaScript/TypeScript & Code Quality",
+        "children": [
+            "What is the event loop in JavaScript, and how do microtasks (Promises) differ from macrotasks?",
+            "Explain how closures can lead to bugs in async code; give an example and how you’d fix it.",
+            "How do you use TypeScript to enforce runtime-safety patterns (e.g., type guards, discriminated unions) and reduce null/undefined errors?"
+        ]
+    },
+    {
+        "name": "Backend Fundamentals (Node.js/Express or similar)",
+        "children": [
+            "How does Express middleware work end-to-end, and how does the request/response flow through multiple middleware functions?",
+            "What’s the difference between stateless and stateful authentication in an API (e.g., sessions vs JWT), and what are common pitfalls?",
+            "Design an endpoint that supports pagination + filtering + sorting: what parameters would you use and how would you validate them?"
+        ]
+    },
+    {
+        "name": "Databases & Data Modeling",
+        "children": [
+            "Explain normalization vs denormalization and when you’d intentionally denormalize for performance.",
+            "What is the difference between indexes, primary keys, and unique constraints, and how do they affect query performance?",
+            "Model a system where users can have many-to-many relationships (e.g., users ↔ roles): what tables/constraints would you design and why?"
+        ]
+    },
+    {
+        "name": "API Design, Security & Authentication",
+        "children": [
+            "What’s the difference between authentication and authorization, and how would you implement role-based access control (RBAC) at the API layer?",
+            "How do CORS and CSRF differ, and what conditions make each one important for a typical SPA + API setup?",
+            "Explain how you would design secure token handling (refresh tokens, rotation, storage strategy) and mitigate common threats."
+        ]
+    },
+    {
+        "name": "Systems: Testing, DevOps & Observability",
+        "children": [
+            "What’s the difference between unit, integration, and end-to-end tests, and where do you typically draw the line for each?",
+            "How would you set up logging and basic monitoring for an API (what logs, log levels, and what metrics)?",
+            "How would you use CI/CD pipelines with automated tests and migrations safely (including rollback/health checks) when deploying to production?"
+        ]
+    }
+]
