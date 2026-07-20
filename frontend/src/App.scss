@@ -1,8 +1,8 @@
-$bg: #0f172a;
+$bg: #0b4e68;
 $card: #1e293b;
 $text: #f8fafc;
 $accent: #38bdf8;
-$success: #4ade80;
+$success: #04b5fc;
 $error: #f87171;
 
 body {
@@ -32,10 +32,10 @@ h1 {
 }
 
 .card {
-  background: $card;
+  // background: $card;
   border-radius: 12px;
   padding: 1.5rem 2rem;
-  min-width: 280px;
+  min-width: 320px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
 
   h2 {
@@ -53,8 +53,4 @@ h1 {
 .error {
   color: $error;
   font-weight: 600;
-}
-
-.auth-card {
-  margin-top: 1rem;
 }

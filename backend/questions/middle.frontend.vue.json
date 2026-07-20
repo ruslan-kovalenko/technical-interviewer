@@ -8,14 +8,14 @@
         ]
     },
     {
-        "name": "Vue.js (2 topics)",
+        "name": "Vue.js — Reactivity & lifecycle",
         "children": [
             "In Vue 3, how do `ref` and `reactive` differ, and how does reactivity tracking work with template rendering?",
             "Describe when to use `computed` vs `watch` in Vue—include an example where the choice matters for performance or correctness."
         ]
     },
     {
-        "name": "Vue.js (2 topics)",
+        "name": "Vue.js — State management & lists",
         "children": [
             "How do you structure state management in Vue 3 (e.g., local state, composables, or Pinia), and what are the trade-offs?",
             "Explain how to implement and optimize a list rendering in Vue (keys, virtual scrolling) to avoid common UI bugs and performance issues."

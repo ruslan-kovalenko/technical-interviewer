@@ -1,10 +1,14 @@
-import { GoogleLogin } from '@react-oauth/google';
-import { useMutation } from '@tanstack/react-query';
+import { useState } from 'react';
+import { useMutation, useQuery } from '@tanstack/react-query';
 import { jwtDecode } from 'jwt-decode';
 import axios from 'axios';
+import Auth from './components/auth/Auth';
+import Competence from './components/competence/Competence';
+import Interview from './components/interview/Interview';
+import { loadStoredUser, saveStoredUser } from './components/auth/userStorage';
 
 function App() {
-  const googleClientId = import.meta.env.VITE_GOOGLE_CLIENT_ID;
+  const [user, setUser] = useState(() => loadStoredUser());
 
   const registerUser = useMutation({
     mutationFn: async (credentialResponse) => {
@@ -20,32 +24,52 @@ function App() {
 
       return data;
     },
+    onSuccess: (data) => {
+      saveStoredUser(data);
+      setUser(data);
+    },
+  });
+
+  const { data: startedAssessment, isPending: isAssessmentPending } = useQuery({
+    queryKey: ['assessment', user?.email],
+    queryFn: async () => {
+      const { data } = await axios.get('/api/assessment', {
+        params: { email: user.email },
+      });
+      return data;
+    },
+    enabled: !!user?.email,
   });
 
   return (
     <main className="app">
-      <h1>Tech Interviewer AI</h1>
-      <p className="subtitle">Full-stack starter</p>
+      <h1>Tech Interviewer</h1>
+      <p className="mb-5">
+        Log in, select your level of competence and start an AI-driven technical interview!
+      </p>
 
-      <section className="card auth-card">
-        <h2>Sign in</h2>
-        {googleClientId ? (
-          <GoogleLogin
+      <section className="card auth-card bg-slate-800 text-left">
+        {!user && (
+          <Auth
             onSuccess={registerUser.mutate}
             onError={() => registerUser.mutate(null)}
+            isPending={registerUser.isPending}
+            isError={registerUser.isError}
+            error={registerUser.error}
           />
-        ) : (
-          <p className="error">Set VITE_GOOGLE_CLIENT_ID in frontend/.env</p>
         )}
 
-        {registerUser.isPending && <p>Signing in...</p>}
-        {registerUser.isError && (
-          <p className="error">{registerUser.error.message || 'Failed to save user'}</p>
+        {user && isAssessmentPending && <p>Loading...</p>}
+
+        {user && !isAssessmentPending && !startedAssessment && (
+          <>
+            <p className="success mb-3">Hello, {user.name}!</p>
+            <Competence email={user.email} />
+          </>
         )}
-        {registerUser.isSuccess && (
-          <p className="success">
-            Signed in as {registerUser.data.name} ({registerUser.data.email})
-          </p>
+
+        {user && !isAssessmentPending && startedAssessment && (
+          <Interview assessment={startedAssessment} />
         )}
       </section>
     </main>

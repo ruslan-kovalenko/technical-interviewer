@@ -1,5 +1,6 @@
 import { AiEvaluatorService } from './ai-evaluator.service';
 import { BadRequestException, Body, ConflictException, Controller, Get, NotFoundException, Post, Query } from '@nestjs/common';
+import { isInterviewQuestion, InterviewProgress } from 'src/types/QuestionTypes';
 import { QuestionAnswerService } from './question-answer.service';
 import { answerDataSchema, questionRequestSchema } from 'src/types/UserTypes';
 
@@ -11,7 +12,7 @@ export class QuestionAnswerController {
   ) {}
 
   @Get()
-  async getQuestion(@Query('assessmentId') assessmentId: string) {
+  async getQuestion(@Query('assessmentId') assessmentId: string): Promise<InterviewProgress> {
     const parsed = questionRequestSchema.safeParse({ assessmentId });
 
     if (!parsed.success) {
@@ -22,7 +23,7 @@ export class QuestionAnswerController {
   }
 
   @Post()
-  async provideAnswer(@Body() body: unknown) {
+  async provideAnswer(@Body() body: unknown): Promise<InterviewProgress> {
     const parsed = answerDataSchema.safeParse(body);
 
     if (!parsed.success) {
@@ -44,15 +45,22 @@ export class QuestionAnswerController {
 
     const currentQuestion = await this.questionAnswerService.getQuestionWrapper(assessmentId, null);
 
-    if (!currentQuestion.question) {
+    if (!isInterviewQuestion(currentQuestion)) {
       throw new ConflictException('Assessment is already completed');
+    }
+
+    if (!currentQuestion.question) {
+      throw new ConflictException('Current question could not be determined');
     }
 
     if (currentQuestion.topic !== topic || currentQuestion.questionIndex !== questionIndex) {
       throw new ConflictException('This question has already been answered or is not current');
     }
 
-    const evaluatedScore = await this.aiEvaluatorService.evaluateAnswer(question, answer);
+    const evaluatedScore =
+      answer.trim() === ''
+        ? 0
+        : await this.aiEvaluatorService.evaluateAnswer(question, answer);
 
     await this.questionAnswerService.saveScore(topic, evaluatedScore, assessmentId, questionIndex);
 

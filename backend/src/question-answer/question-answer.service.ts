@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
 import { AssessmentService } from '../assessment/assessment.service';
-import { InterviewQuestion, QuestionTopic } from '../types/QuestionTypes';
+import { FinalResultMode, InterviewFinalResult, InterviewProgress, QuestionTopic } from '../types/QuestionTypes';
 import { PrismaService } from 'src/prisma/prisma.service';
 import { Score } from '@prisma/client';
 
@@ -11,7 +11,7 @@ export class QuestionAnswerService {
     private readonly prisma: PrismaService,
   ) {}
   
-  async getQuestionWrapper(assessmentId: number, score: number | null) {
+  async getQuestionWrapper(assessmentId: number, score: number | null): Promise<InterviewProgress> {
     const questions = await this.assessmentService.getQuestions(assessmentId);
 
     return await this.getQuestion(assessmentId, questions, score);
@@ -37,7 +37,7 @@ export class QuestionAnswerService {
     return true;
   }
 
-  async getQuestion(assessmentId: number, questions: QuestionTopic[], score: number | null): Promise<InterviewQuestion> {
+  async getQuestion(assessmentId: number, questions: QuestionTopic[], score: number | null): Promise<InterviewProgress> {
     const lastQuestionScored = await this.prisma.score.findFirst({
       where: { assessmentId },
       orderBy: { id: 'desc' },
@@ -81,7 +81,38 @@ export class QuestionAnswerService {
       };
     }
 
-    return { question: '', topic: '', questionIndex: 0 };
+    await this.assessmentService.setFinished(assessmentId);
+
+    return {
+      strengths: await this.getFinalResult(assessmentId, 'strengths'),
+      weaknesses: await this.getFinalResult(assessmentId, 'weaknesses'),
+    };
+  }
+
+  async getFinalResult(
+    assessmentId: number,
+    mode: FinalResultMode,
+  ): Promise<InterviewFinalResult> {
+    const rows = await this.prisma.score.groupBy({
+      by: ['topic'],
+      where: {
+        assessmentId,
+        score: mode === 'strengths' ? { gte: 71 } : { lt: 71 },
+      },
+      _avg: {
+        score: true,
+      },
+      orderBy: {
+        topic: 'asc',
+      },
+    });
+
+    return {
+      topics: rows.map((row) => ({
+        topic: row.topic,
+        averageScore: Math.round(row._avg.score || 0),
+      })),
+    };
   }
 
   async saveScore(

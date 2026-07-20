@@ -45,11 +45,13 @@ const withFrameworkCompetenceRules = <T extends z.ZodTypeAny>(schema: T) =>
     },
   );
 
+export const emailSchema = z.string().email();
+
 export const userDataSchema = withFrameworkCompetenceRules(competenceLevelSchema);
 
 export const assessmentSchema = withFrameworkCompetenceRules(
   competenceLevelSchema.extend({
-    email: z.string().email(),
+    email: emailSchema,
   }),
 );
 

@@ -12,6 +12,18 @@ export class AssessmentService {
 
   constructor(private readonly prisma: PrismaService) {}
 
+  async startedAssessment(userId: number): Promise<Assessment | null> {
+    return await this.prisma.assessment.findFirst({
+      where: {
+        userId,
+        status: 'started'
+      },
+      orderBy: {
+        createdAt: 'desc'
+      }
+    })
+  }
+
   async getAssessmentById(assessmentId: number): Promise<Assessment | null> {
     return this.prisma.assessment.findFirst({ where: { id: assessmentId }});
   }
@@ -61,7 +73,7 @@ export class AssessmentService {
     return questions;
   }
 
-  private async loadQuestionsFromFile(assessment: Assessment): Promise<QuestionTopic[]> {
+  async loadQuestionsFromFile(assessment: Assessment): Promise<QuestionTopic[]> {
     const { level, scope } = assessment;
     const framework = assessment.frontendFramework
       ? `.${assessment.frontendFramework.toLowerCase()}`
@@ -80,5 +92,16 @@ export class AssessmentService {
 
       throw e;
     }
+  }
+  
+  async setFinished(assessmentId: number): Promise<void> {
+    await this.prisma.assessment.update({
+      where: {
+        id: assessmentId
+      },
+      data: {
+        status: 'finished'
+      },
+    })
   }
 }
