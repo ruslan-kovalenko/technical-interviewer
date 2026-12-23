@@ -133,8 +133,10 @@ function Competence({ email }: CompetenceProps) {
 
       {createAssessment.isError && (
         <p className="text-sm text-red-400">
-          {createAssessment.error instanceof Error
-            ? createAssessment.error.message
+          {axios.isAxiosError(createAssessment.error)
+            ? (typeof createAssessment.error.response?.data?.message === 'string'
+                ? createAssessment.error.response.data.message
+                : createAssessment.error.message)
             : 'Failed to start assessment'}
         </p>
       )}

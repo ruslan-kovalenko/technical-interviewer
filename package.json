@@ -2,10 +2,16 @@
   "name": "tech-interviewer-ai",
   "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
   "scripts": {
-    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
-    "backend": "npm run dev --prefix backend",
-    "frontend": "npm run dev --prefix frontend"
+    "dev": "concurrently --names frontend,backend --kill-others-on-fail \"npm run dev -w frontend\" \"npm run dev -w backend\"",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "start": "npm run start:prod -w backend",
+    "docker:build": "docker build -t tech-interviewer-ai .",
+    "docker:run": "docker run --rm -p 8080:8080 --env-file .env tech-interviewer-ai"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"

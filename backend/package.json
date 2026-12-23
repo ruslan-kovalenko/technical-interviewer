@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "nest start --watch",
     "build": "nest build",
-    "start": "node server.js",
+    "start:prod": "node dist/main.js",
     "prisma:generate": "prisma generate",
     "batch:skill-generator": "tsx --tsconfig tsconfig.scripts.json scripts/batch-requests.ts",
     "batch:skill-generator:save": "tsx --tsconfig tsconfig.scripts.json scripts/batch-requests.ts --save"
@@ -24,6 +24,7 @@
   },
   "devDependencies": {
     "@nestjs/cli": "^11.0.6",
+    "@types/express": "^5.0.6",
     "@types/node": "^22.14.0",
     "prisma": "^6.6.0",
     "tsx": "^4.19.3",

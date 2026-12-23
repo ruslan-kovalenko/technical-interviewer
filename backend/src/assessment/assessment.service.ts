@@ -24,6 +24,13 @@ export class AssessmentService {
     })
   }
 
+  async latestAssessment(userId: number): Promise<Assessment | null> {
+    return await this.prisma.assessment.findFirst({
+      where: { userId },
+      orderBy: { createdAt: 'desc' },
+    });
+  }
+
   async getAssessmentById(assessmentId: number): Promise<Assessment | null> {
     return this.prisma.assessment.findFirst({ where: { id: assessmentId }});
   }

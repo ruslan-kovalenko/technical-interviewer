@@ -30,6 +30,19 @@ function App() {
     },
   });
 
+  const { isPending: isUserSyncPending, isError: isUserSyncError } = useQuery({
+    queryKey: ['google-auth', user?.email],
+    queryFn: async () => {
+      const { data } = await axios.post('/api/google-auth', {
+        email: user.email,
+        name: user.name,
+      });
+      saveStoredUser(data);
+      return data;
+    },
+    enabled: !!user?.email,
+  });
+
   const { data: startedAssessment, isPending: isAssessmentPending } = useQuery({
     queryKey: ['assessment', user?.email],
     queryFn: async () => {
@@ -38,7 +51,7 @@ function App() {
       });
       return data;
     },
-    enabled: !!user?.email,
+    enabled: !!user?.email && !isUserSyncPending && !isUserSyncError,
   });
 
   return (
@@ -59,16 +72,30 @@ function App() {
           />
         )}
 
-        {user && isAssessmentPending && <p>Loading...</p>}
+        {user && (isUserSyncPending || isAssessmentPending) && <p>Loading...</p>}
 
-        {user && !isAssessmentPending && !startedAssessment && (
+        {user && isUserSyncError && (
+          <p className="text-sm text-red-400">
+            Could not restore your session. Please sign in again.
+          </p>
+        )}
+
+        {user &&
+          !isUserSyncPending &&
+          !isUserSyncError &&
+          !isAssessmentPending &&
+          !startedAssessment && (
           <>
             <p className="success mb-3">Hello, {user.name}!</p>
             <Competence email={user.email} />
           </>
         )}
 
-        {user && !isAssessmentPending && startedAssessment && (
+        {user &&
+          !isUserSyncPending &&
+          !isUserSyncError &&
+          !isAssessmentPending &&
+          startedAssessment && (
           <Interview assessment={startedAssessment} />
         )}
       </section>

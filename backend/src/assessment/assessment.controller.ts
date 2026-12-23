@@ -26,9 +26,7 @@ export class AssessmentController {
 
     if (!user) return null;
 
-    const assessment = await this.assessmentService.startedAssessment(user.id);
-
-    return assessment;
+    return this.assessmentService.latestAssessment(user.id);
   }
 
   @Post()
