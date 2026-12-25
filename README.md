@@ -6,6 +6,8 @@ Fullstack project (React + Nest.js). Interaction with OpenAI to generate questio
 
 **Stack:** React + Vite (frontend), NestJS + Prisma + PostgreSQL (backend).
 
+**Production:** https://technical-interviewer-aqxirn5xya-ue.a.run.app/
+
 ## Requirements
 
 - Node.js 20+

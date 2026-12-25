@@ -1,7 +1,8 @@
 import { GoogleLogin } from '@react-oauth/google';
+import { getGoogleClientId } from '../../config/runtime.js';
 
 function Auth({ onSuccess, onError, isPending, isError, error }) {
-  const googleClientId = import.meta.env.VITE_GOOGLE_CLIENT_ID;
+  const googleClientId = getGoogleClientId();
 
   return (
     <>
@@ -13,7 +14,10 @@ function Auth({ onSuccess, onError, isPending, isError, error }) {
       {googleClientId ? (
         <GoogleLogin onSuccess={onSuccess} onError={onError} />
       ) : (
-        <p className="error">Set VITE_GOOGLE_CLIENT_ID in frontend/.env</p>
+        <p className="error">
+          Google Sign-In is not configured. Set GOOGLE_CLIENT_ID (or VITE_GOOGLE_CLIENT_ID for
+          local dev) in the root .env and redeploy.
+        </p>
       )}
     </>
   );

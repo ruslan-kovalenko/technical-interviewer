@@ -11,7 +11,8 @@
     "build": "npm run build -w backend && npm run build -w frontend",
     "start": "npm run start:prod -w backend",
     "docker:build": "docker build -t tech-interviewer-ai .",
-    "docker:run": "docker run --rm -p 8080:8080 --env-file .env tech-interviewer-ai"
+    "docker:run": "docker run --rm -p 8080:8080 --env-file .env tech-interviewer-ai",
+    "deploy:cloud-run": "bash scripts/deploy-cloud-run.sh"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"
